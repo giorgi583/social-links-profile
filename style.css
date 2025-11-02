@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+:root {
+  --cardbg: rgb(34, 34, 34);
+  --btnbg: rgb(54, 54, 54);
+  --london: rgb(200, 255, 0);
+  --white: white;
+  --black: black;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--black);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: var(--white);
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--cardbg);
+  padding: 30px;
+  border-radius: 12px;
+  align-items: center;
+  gap: 25px;
+}
+img {
+  width: 100%;
+  border-radius: 50%;
+}
+.img {
+  width: 70px;
+}
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 260px;
+}
+.ttls {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+h1 {
+  font-size: 22px;
+  font-weight: 500;
+}
+h3 {
+  color: var(--london);
+  font-size: 12px;
+  font-weight: 500;
+}
+p {
+  font-size: 12px;
+}
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: var(--btnbg);
+  border-radius: 5px;
+  color: var(--white);
+  border: none;
+  font-weight: bold;
+  font-size: 12px;
+  transition: 0.3s;
+}
+button:hover {
+    cursor: pointer;
+    background-color: var(--london);
+    color: var(--cardbg);
+}
+@media(max-width:700px){
+    .card {
+        padding: 20px;
+    }
+}
